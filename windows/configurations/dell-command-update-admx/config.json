@@ -1,0 +1,15 @@
+{
+  "name": "Réglages Dell Command Update (modèles ADMX)",
+  "intune_name": "WKS-GBL-CFG-Manage DCU",
+  "platform": "windows",
+  "profile_type": "Modeles d'administration importes (ADMX)",
+  "share_files": [
+    "Dell Command Update.ADMX",
+    "Dell Unified User Consent.ADMX",
+    "Dell.ADMX",
+    "en-US/Dell Command Update.ADML",
+    "en-US/Dell Unified User Consent.ADML",
+    "en-US/Dell.ADML"
+  ],
+  "legacy_folder": "01-Configurations/01-Dell ADMX"
+}
