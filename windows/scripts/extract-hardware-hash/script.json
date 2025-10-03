@@ -1,0 +1,8 @@
+{
+  "name": "Extraction du hash Autopilot",
+  "run_by": "technicien (poste neuf ou reconditionne, avant enregistrement Autopilot)",
+  "entry": "Get-HardwareHash.cmd",
+  "usage": "Get-HardwareHash.cmd EMEA",
+  "legacy_folder": "01-Configurations/03-ExtractHardwareHash",
+  "notes": "Version EMEA."
+}
