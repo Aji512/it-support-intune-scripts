@@ -1,0 +1,9 @@
+{
+  "name": "Priorité des cartes réseau (métrique)",
+  "intune_name": "SRC-GBL-SET-METRIC",
+  "platform": "windows",
+  "detect": "Detection_Metric.ps1",
+  "remediate": "Remediation_Metric.ps1",
+  "run_as": "system",
+  "legacy_folder": "01-Configurations/05-Metrics_Remediation"
+}
