@@ -1,0 +1,9 @@
+{
+  "name": "Désactiver mDNS",
+  "intune_name": "SRC-GBL-DIS-MDNS",
+  "platform": "windows",
+  "detect": "Detect_mDNS.ps1",
+  "remediate": "Remediate_mDNS.ps1",
+  "run_as": "system",
+  "legacy_folder": "01-Configurations/07-Remediation - mDNS"
+}
