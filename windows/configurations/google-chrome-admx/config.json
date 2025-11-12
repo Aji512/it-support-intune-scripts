@@ -1,0 +1,16 @@
+{
+  "name": "Réglages Google Chrome (modèles ADMX)",
+  "intune_name": "a-confirmer",
+  "platform": "windows",
+  "profile_type": "Modeles d'administration importes (ADMX)",
+  "share_files": [
+    "chrome.admx",
+    "Google.admx",
+    "GoogleUpdate.admx",
+    "en-US/chrome.adml",
+    "en-US/Google.adml",
+    "en-US/GoogleUpdate.adml"
+  ],
+  "legacy_folder": "01-Configurations/02-Google-ADMX-Intune-Template",
+  "notes": "Les 6 fichiers du partage font moins de 200 octets alors qu'un ADMX Chrome fait plusieurs centaines de Ko : probablement vides ou incomplets, a verifier."
+}
