@@ -1,0 +1,6 @@
+{
+  "name": "Réinitialiser le code PIN Windows Hello",
+  "run_by": "technicien, a la demande (session de l'utilisateur)",
+  "entry": "ResetPin.ps1",
+  "legacy_folder": "01-Configurations/08-Reset_Windows_Hello"
+}
