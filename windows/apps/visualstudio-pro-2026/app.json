@@ -1,0 +1,20 @@
+{
+  "name": "Visual Studio Professional 2026",
+  "intune_name": "WKS-GBL-APP-Visual Studio Pro 2026",
+  "platform": "windows",
+  "type": "win32-script",
+  "version": "18.0.1",
+  "assignment": "available",
+  "installer": {
+    "file": "vs_Professional.exe",
+    "source_url": "https://visualstudio.microsoft.com/downloads/"
+  },
+  "install_command": "powershell.exe -ExecutionPolicy Bypass -File .\\VS26_install.ps1",
+  "uninstall_command": "\"%ProgramFiles(x86)%\\Microsoft Visual Studio\\Installer\\setup.exe\" uninstall --installPath \"%ProgramFiles%\\Microsoft Visual Studio\\18\\Professional\" --quiet --norestart",
+  "detection": {
+    "type": "file",
+    "path": "%ProgramFiles%\\Microsoft Visual Studio\\18\\Professional\\Common7\\IDE\\devenv.exe"
+  },
+  "legacy_folder": "02-Packages/Visual Studio Pro 2026/18.0.1",
+  "notes": "Sur le partage, la version etait deja un sous-dossier (18.0.1) : c'est le rangement cible pour tous les installeurs. La liste des composants est dans .vsconfig."
+}
