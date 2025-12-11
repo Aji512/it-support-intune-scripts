@@ -1,0 +1,9 @@
+{
+  "name": "Nom des postes APAC",
+  "intune_name": "SRC-APAC-REN-DEVICE",
+  "platform": "windows",
+  "detect": "Check_AP-Name.ps1",
+  "remediate": "Remediation_AP-Name.ps1",
+  "run_as": "system",
+  "legacy_folder": "01-Configurations/06-Naming Convention/APAC"
+}
