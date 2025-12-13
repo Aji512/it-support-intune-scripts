@@ -1,0 +1,22 @@
+{
+  "name": "Mot de passe BIOS Dell",
+  "intune_name": "WKS-GBL-APP-Dell BIOS Password",
+  "platform": "windows",
+  "type": "win32-script",
+  "version": "1.0",
+  "assignment": "required",
+  "install_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Setup_Dell_Bios_Password.ps1",
+  "uninstall_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Remove_Dell_Bios_Password.ps1",
+  "detection": {
+    "type": "script",
+    "file": "Detection.ps1"
+  },
+  "share_files": [
+    "cctk"
+  ],
+  "secret_files": [
+    "bios.secret"
+  ],
+  "legacy_folder": "02-Packages/09-BiosPassword (Prod)",
+  "notes": "Le dossier Remediation\\ de l'ancien emplacement (Detection.ps1 seul) n'est pas repris : role a confirmer."
+}
