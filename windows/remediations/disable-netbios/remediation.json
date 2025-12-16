@@ -1,0 +1,10 @@
+{
+  "name": "Désactiver NetBIOS",
+  "intune_name": "SRC-GBL-DIS-NETBIOS",
+  "platform": "windows",
+  "detect": "Detection.ps1",
+  "remediate": "Remediation.ps1",
+  "run_as": "system",
+  "legacy_folder": "02-Packages/10-Desable NetBios",
+  "notes": "Rangee dans 02-Packages sur l'ancien partage alors que c'est une remediation."
+}
