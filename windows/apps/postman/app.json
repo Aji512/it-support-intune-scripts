@@ -1,0 +1,20 @@
+{
+  "name": "Postman",
+  "intune_name": "WKS-GBL-APP-Postman",
+  "platform": "windows",
+  "type": "win32-psadt",
+  "version": "a-confirmer",
+  "assignment": "available",
+  "installer": {
+    "file": "Postman (x64).exe",
+    "source_url": "https://www.postman.com/downloads/"
+  },
+  "install_command": "Deploy-Application.exe -DeploymentType Install -DeployMode Silent",
+  "uninstall_command": "Deploy-Application.exe -DeploymentType Uninstall -DeployMode Silent",
+  "detection": {
+    "type": "script",
+    "file": "Detection.ps1"
+  },
+  "legacy_folder": "02-Packages/05-Postman/PSADT",
+  "notes": "Le nom de l'installeur sur le partage ne contient pas de version : a relever dans les proprietes du .exe."
+}
