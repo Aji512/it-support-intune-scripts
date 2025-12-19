@@ -1,0 +1,21 @@
+{
+  "name": "Firefox ESR",
+  "intune_name": "WKS-GBL-APP-Firefox ESR",
+  "platform": "windows",
+  "type": "win32-psadt",
+  "version": "146.0",
+  "assignment": "required",
+  "installer": {
+    "file": "Firefox Setup 146.0.msi",
+    "source_url": "https://www.mozilla.org/firefox/enterprise/"
+  },
+  "install_command": "Deploy-Application.exe -DeploymentType Install -DeployMode Silent",
+  "uninstall_command": "Deploy-Application.exe -DeploymentType Uninstall -DeployMode Silent",
+  "detection": {
+    "type": "file",
+    "path": "%ProgramFiles%\\Mozilla Firefox\\firefox.exe",
+    "version": ">= 146.0"
+  },
+  "legacy_folder": "02-Packages/04-FireFox ESR",
+  "notes": "Toolkit PSADT stocke une seule fois (templates/psadt). Sur l'ancien partage : msi present deux fois et toolkit complet copie dans le dossier."
+}
