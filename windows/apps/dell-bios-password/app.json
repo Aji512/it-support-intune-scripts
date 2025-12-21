@@ -3,7 +3,7 @@
   "intune_name": "WKS-GBL-APP-Dell BIOS Password",
   "platform": "windows",
   "type": "win32-script",
-  "version": "1.0",
+  "version": "1.1",
   "assignment": "required",
   "install_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Setup_Dell_Bios_Password.ps1",
   "uninstall_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Remove_Dell_Bios_Password.ps1",
