@@ -1,0 +1,21 @@
+{
+  "name": "Intel Driver & Support Assistant",
+  "intune_name": "WKS-GBL-APP-Intel DSA",
+  "platform": "windows",
+  "type": "win32-psadt",
+  "status": "modele",
+  "version": "a-confirmer",
+  "assignment": "available",
+  "installer": {
+    "file": "Intel-Driver-and-Support-Assistant-Installer.exe",
+    "source_url": "https://www.intel.com/content/www/us/en/support/detect.html"
+  },
+  "install_command": "Deploy-Application.exe -DeploymentType Install -DeployMode Silent",
+  "uninstall_command": "Deploy-Application.exe -DeploymentType Uninstall -DeployMode Silent",
+  "detection": {
+    "type": "file",
+    "path": "%ProgramFiles%\\Intel\\Driver and Support Assistant\\DSAService.exe"
+  },
+  "legacy_folder": "02-Packages/06-Intel Diag (template)",
+  "notes": "Le dossier s'appelait '(template)' sur le partage : modele de paquet PSADT, a confirmer s'il est deploye."
+}
