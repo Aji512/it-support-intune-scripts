@@ -10,12 +10,12 @@
 [CmdletBinding()]
 param(
     [Parameter(Mandatory = $true)]
-    [ValidateSet('EMEA')]
+    [ValidateSet('EMEA', 'AMER', 'APAC')]
     [string] $Region
 )
 $ErrorActionPreference = 'Stop'
 
-$groupTag = @{ EMEA = 'EMEA-Standard' }[$Region]
+$groupTag = @{ EMEA = 'EMEA-Standard'; AMER = 'AMER-Standard'; APAC = 'APAC-Standard' }[$Region]
 $serial = (Get-CimInstance -ClassName Win32_BIOS).SerialNumber.Trim()
 $outFile = Join-Path $PSScriptRoot "$serial.csv"
 

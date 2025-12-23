@@ -2,7 +2,7 @@
   "name": "Extraction du hash Autopilot",
   "run_by": "technicien (poste neuf ou reconditionne, avant enregistrement Autopilot)",
   "entry": "Get-HardwareHash.cmd",
-  "usage": "Get-HardwareHash.cmd EMEA",
+  "usage": "Get-HardwareHash.cmd EMEA | AMER | APAC",
   "legacy_folder": "01-Configurations/03-ExtractHardwareHash",
-  "notes": "Version EMEA."
+  "notes": "Sur le partage : 3 dossiers regionaux, chacun avec sa copie du script communautaire (17 Ko), une copie '- Copy' et un APAC.zip."
 }
