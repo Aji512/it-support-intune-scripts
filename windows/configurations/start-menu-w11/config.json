@@ -1,0 +1,7 @@
+{
+  "name": "Menu Démarrer Windows 11 (applis épinglées)",
+  "intune_name": "a-confirmer",
+  "platform": "windows",
+  "profile_type": "Catalogue des parametres - Start > Configure Start Pins",
+  "legacy_folder": "01-Configurations/11-StartMenu_W11"
+}
