@@ -1,0 +1,57 @@
+{
+  "name": "Configuration OpenVPN",
+  "platform": "windows",
+  "type": "win32-script",
+  "version": "1.0",
+  "assignment": "required",
+  "uninstall_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Uninstall.ps1",
+  "share_files": [
+    "company-ca.cer"
+  ],
+  "variants": [
+    {
+      "region": "EMEA",
+      "intune_name": "WKS-EMEA-APP-OpenVPN Config",
+      "install_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Install.ps1 -Region EMEA",
+      "secret_files": [
+        "FR.ovpn",
+        "ta.key",
+        "user.txt"
+      ],
+      "detection": {
+        "type": "file",
+        "path": "%ProgramFiles%\\OpenVPN\\config\\FR.ovpn"
+      }
+    },
+    {
+      "region": "AMER",
+      "intune_name": "WKS-AMER-APP-OpenVPN Config",
+      "install_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Install.ps1 -Region AMER",
+      "secret_files": [
+        "US.ovpn",
+        "ta.key",
+        "user.txt"
+      ],
+      "detection": {
+        "type": "file",
+        "path": "%ProgramFiles%\\OpenVPN\\config\\US.ovpn"
+      }
+    },
+    {
+      "region": "APAC",
+      "intune_name": "WKS-APAC-APP-OpenVPN Config",
+      "install_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Install.ps1 -Region APAC",
+      "secret_files": [
+        "IN.ovpn",
+        "ta.key",
+        "user.txt"
+      ],
+      "detection": {
+        "type": "file",
+        "path": "%ProgramFiles%\\OpenVPN\\config\\IN.ovpn"
+      }
+    }
+  ],
+  "legacy_folder": "02-Packages/OpenVPN (13-AMER, 14_EMEA, 15_APAC, et leurs _V2)",
+  "notes": "Un seul script pour les trois regions (parametre -Region) au lieu de 7 dossiers. Les .ovpn, ta.key et user.txt restent dans le dossier a acces restreint du partage."
+}
