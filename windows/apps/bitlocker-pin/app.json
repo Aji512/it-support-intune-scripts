@@ -3,7 +3,7 @@
   "intune_name": "WKS-GBL-APP-BitLocker PIN",
   "platform": "windows",
   "type": "win32-script",
-  "version": "1.0",
+  "version": "1.1",
   "assignment": "required",
   "install_command": "ServiceUI.exe -process:explorer.exe %SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -File .\\Set_Pin_Bitlocker.ps1",
   "uninstall_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Reset_PIN_BitLocker.ps1",

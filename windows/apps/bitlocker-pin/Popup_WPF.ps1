@@ -5,7 +5,9 @@
     EXEMPLE DE DEMONSTRATION - contenu fictif reconstitue a partir du nom du fichier sur le partage.
 #>
 Add-Type -AssemblyName PresentationFramework
-$minLength = 6
+
+# 1.1 : longueur minimale portee a 8 chiffres et message d'aide
+$minLength = 8
 
 [xml]$xaml = @'
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
