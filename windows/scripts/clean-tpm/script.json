@@ -1,0 +1,7 @@
+{
+  "name": "Remise à zéro du TPM",
+  "run_by": "technicien (avant reattribution ou reinstallation d'un poste)",
+  "entry": "RunPsScript-CleanTPM.cmd",
+  "legacy_folder": "01-Configurations/04-Clean TPM/CleanTPM",
+  "notes": "Action irreversible : la cle de recuperation BitLocker doit etre sauvegardee dans Entra avant."
+}
