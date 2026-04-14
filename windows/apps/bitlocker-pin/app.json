@@ -3,7 +3,7 @@
   "intune_name": "WKS-GBL-APP-BitLocker PIN",
   "platform": "windows",
   "type": "win32-script",
-  "version": "1.1",
+  "version": "2.0",
   "assignment": "required",
   "install_command": "ServiceUI.exe -process:explorer.exe %SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe -ExecutionPolicy Bypass -WindowStyle Hidden -File .\\Set_Pin_Bitlocker.ps1",
   "uninstall_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Reset_PIN_BitLocker.ps1",
@@ -18,5 +18,15 @@
     "pin.secret"
   ],
   "legacy_folder": "02-Packages/11-Pin Bitlocker Prod v2 (et 08-PIN_Bitlocker, copie imbriquee)",
-  "notes": "ServiceUI.exe (outil Microsoft MDT) affiche la fenetre de saisie a l'utilisateur connecte ; il reste sur le partage. Le PIN par defaut de ResetBitLockerPin_Admin.ps1 est lu dans pin.secret, jamais ecrit dans un script."
+  "notes": "ServiceUI.exe (outil Microsoft MDT) affiche la fenetre de saisie a l'utilisateur connecte ; il reste sur le partage. Le PIN par defaut de ResetBitLockerPin_Admin.ps1 est lu dans pin.secret, jamais ecrit dans un script. Requirement.ps1 et Requirement_ESP.ps1 : verifier lesquels sont reellement utilises dans Intune.",
+  "requirements": [
+    {
+      "type": "script",
+      "file": "Requirement.ps1"
+    },
+    {
+      "type": "script",
+      "file": "Requirement_ESP.ps1"
+    }
+  ]
 }
