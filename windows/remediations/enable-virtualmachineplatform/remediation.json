@@ -1,0 +1,9 @@
+{
+  "name": "Activer Virtual Machine Platform (WSL)",
+  "intune_name": "a-confirmer",
+  "platform": "windows",
+  "detect": "Detection_VirtualMachinePlatform.ps1",
+  "remediate": "Remediation_VirtualMachinePlatform.ps1",
+  "run_as": "system",
+  "legacy_folder": "01-Configurations/10-VirtualMachinePlatform"
+}
