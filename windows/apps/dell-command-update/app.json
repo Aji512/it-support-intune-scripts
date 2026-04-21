@@ -1,0 +1,25 @@
+{
+  "name": "Dell Command Update",
+  "intune_name": "WKS-GBL-APP-Dell Command Update",
+  "intune_name_today": "Dell Command Update Windows universal app",
+  "platform": "windows",
+  "type": "win32-script",
+  "version": "5.7.0",
+  "assignment": "required",
+  "installer": {
+    "file": "Dell-Command-Update-Windows-Universal-Application_FGK9X_WIN64_5.7.0_A00.EXE",
+    "source_url": "https://www.dell.com/support/kbdoc/000177325"
+  },
+  "install_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Install.ps1",
+  "uninstall_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Uninstall.ps1",
+  "detection": {
+    "type": "registry",
+    "key": "HKLM\\SOFTWARE\\DELL\\UpdateService\\Clients\\CommandUpdate\\Preferences\\Settings",
+    "rule": "exists"
+  },
+  "dependencies": [
+    "dotnet-desktop-runtime-8"
+  ],
+  "legacy_folder": "02-Packages/DCU_5.7",
+  "notes": "Ecart a verifier : Intune affiche 5.7.2 alors que l'installeur du partage est en 5.7.0."
+}
