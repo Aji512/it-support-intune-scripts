@@ -1,0 +1,21 @@
+{
+  "name": ".NET Desktop Runtime 8",
+  "intune_name": "WKS-GBL-APP-NET Desktop Runtime 8",
+  "intune_name_today": "Windows Desktop Runtime (3 applis dans Intune)",
+  "platform": "windows",
+  "type": "win32-exe",
+  "version": "8.0.25",
+  "assignment": "required",
+  "installer": {
+    "file": "windowsdesktop-runtime-8.0.25-win-x64.exe",
+    "source_url": "https://dotnet.microsoft.com/download/dotnet/8.0"
+  },
+  "install_command": "windowsdesktop-runtime-8.0.25-win-x64.exe /install /quiet /norestart",
+  "uninstall_command": "windowsdesktop-runtime-8.0.25-win-x64.exe /uninstall /quiet /norestart",
+  "detection": {
+    "type": "script",
+    "file": "Detection.ps1"
+  },
+  "legacy_folder": "02-Packages/NET Desktop Runtime_V8.0.25",
+  "notes": "Pas de script d'installation : Intune lance directement l'installeur. Dependance de Dell Command Update."
+}
