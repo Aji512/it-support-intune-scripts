@@ -1,0 +1,22 @@
+{
+  "name": "Google Chrome Enterprise (msi)",
+  "intune_name": "WKS-GBL-APP-Google Chrome",
+  "intune_name_today": "Google Chrome (3 applis Chrome dans Intune)",
+  "platform": "windows",
+  "type": "msi",
+  "status": "a-verifier",
+  "version": "a-confirmer",
+  "assignment": "required",
+  "installer": {
+    "file": "googlechromestandaloneenterprise64.msi",
+    "source_url": "https://chromeenterprise.google/download/"
+  },
+  "install_command": "msiexec /i googlechromestandaloneenterprise64.msi /qn",
+  "uninstall_command": "msiexec /x googlechromestandaloneenterprise64.msi /qn",
+  "detection": {
+    "type": "file",
+    "path": "%ProgramFiles%\\Google\\Chrome\\Application\\chrome.exe"
+  },
+  "legacy_folder": "02-Packages/07-Google_Chrome_Entreprise",
+  "notes": "Dans Intune, l'appli Chrome attribuee vient du catalogue d'applications de Microsoft. Ce msi du partage est peut-etre l'ancienne methode : a confirmer, puis passer en type 'catalog' ou retirer."
+}
