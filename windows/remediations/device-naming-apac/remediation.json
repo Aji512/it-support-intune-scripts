@@ -5,5 +5,6 @@
   "detect": "Check_AP-Name.ps1",
   "remediate": "Remediation_AP-Name.ps1",
   "run_as": "system",
-  "legacy_folder": "01-Configurations/06-Naming Convention/APAC"
+  "legacy_folder": "01-Configurations/06-Naming Convention/APAC",
+  "notes": "Sur le partage : 3 variantes du script de correction (Remediation_, Remediation__, _Remediation_). Version reprise : la plus recente, a confirmer."
 }
