@@ -1,0 +1,9 @@
+{
+  "name": "Nom des postes EMEA",
+  "intune_name": "SRC-EMEA-REN-DEVICE",
+  "platform": "windows",
+  "detect": "Check_NamingDevices.ps1",
+  "remediate": "Remediate_NamingDevices.ps1",
+  "run_as": "system",
+  "legacy_folder": "01-Configurations/06-Naming Convention/EMEA"
+}
