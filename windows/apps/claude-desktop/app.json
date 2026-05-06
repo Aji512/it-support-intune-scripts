@@ -1,0 +1,20 @@
+{
+  "name": "Claude Desktop",
+  "intune_name": "WKS-GBL-APP-Claude",
+  "platform": "windows",
+  "type": "win32-script",
+  "version": "1.6259.1.0",
+  "assignment": "available",
+  "installer": {
+    "file": "Claude.msix",
+    "source_url": "https://claude.ai/download"
+  },
+  "install_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Install.ps1",
+  "uninstall_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Uninstall.ps1",
+  "detection": {
+    "type": "script",
+    "file": "Detection.ps1"
+  },
+  "legacy_folder": "02-Packages/Claude_with_cowork_V1.6259.1.0",
+  "notes": "Sur le partage, la version etait dans le nom du dossier. Ici elle est dans la fiche, et le dossier garde le meme nom d'une version a l'autre."
+}
