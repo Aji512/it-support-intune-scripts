@@ -4,5 +4,5 @@
   "platform": "windows",
   "profile_type": "Catalogue des parametres - Default Associations Configuration",
   "legacy_folder": "02-Packages/12-Default_AssociationsAPPS",
-  "notes": "6 fichiers sur le partage (Def_Apps.xml, DefApps.xml, DefaultApps.xml et 3 .txt dont un _Prod) : lequel est en production ?"
+  "notes": "6 fichiers sur le partage (Def_Apps.xml, DefApps.xml, DefaultApps.xml et 3 .txt dont un _Prod) : lequel est en production ? Version reprise : la plus recente (Chrome par defaut)."
 }
