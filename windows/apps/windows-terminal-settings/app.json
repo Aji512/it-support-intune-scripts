@@ -1,0 +1,16 @@
+{
+  "name": "Paramètres Windows Terminal",
+  "intune_name": "WKS-GBL-APP-Windows Terminal Settings",
+  "platform": "windows",
+  "type": "win32-script",
+  "version": "1.0",
+  "assignment": "available",
+  "install_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Install.ps1",
+  "uninstall_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Uninstall.ps1",
+  "detection": {
+    "type": "file",
+    "path": "%LOCALAPPDATA%\\Microsoft\\Windows Terminal\\settings.json"
+  },
+  "legacy_folder": "02-Packages/WindowsTerminalSettings",
+  "notes": "Appli installee dans le contexte utilisateur (les parametres sont dans le profil)."
+}
