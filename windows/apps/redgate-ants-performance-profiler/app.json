@@ -1,0 +1,24 @@
+{
+  "name": "Redgate ANTS Performance Profiler",
+  "intune_name": "WKS-GBL-APP-ANTS Performance Profiler",
+  "platform": "windows",
+  "type": "msi",
+  "version": "11.4.14.5028",
+  "assignment": "available",
+  "installer": {
+    "file": "ANTS Performance Profiler_11.4.14.5028_x64.msi",
+    "transform": "ANTS Performance Profiler_11.4.14.5028_x64.mst",
+    "source_url": "https://www.red-gate.com/products/"
+  },
+  "install_command": "msiexec /i \"ANTS Performance Profiler_11.4.14.5028_x64.msi\" TRANSFORMS=\"ANTS Performance Profiler_11.4.14.5028_x64.mst\" /qn",
+  "uninstall_command": "msiexec /x \"ANTS Performance Profiler_11.4.14.5028_x64.msi\" /qn",
+  "detection": {
+    "type": "msi",
+    "product_code": "{A1B2C3D4-0000-4000-8000-000000000002}"
+  },
+  "share_files": [
+    "ANTS Performance Profiler_11.4.14.5028_x64.mst"
+  ],
+  "legacy_folder": "02-Packages/ANTS Performance Profiler",
+  "notes": "Code produit fictif dans la demo. Sur le partage : msi x86 inutile si tout le parc est en 64 bits ; fichiers .prq = prerequis Visual C++ 2015-2019, a declarer en dependance s'il existe une appli Intune pour eux."
+}
