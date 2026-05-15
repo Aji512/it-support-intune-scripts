@@ -1,0 +1,16 @@
+{
+  "name": "Playwright",
+  "intune_name": "WKS-GBL-APP-Playwright",
+  "platform": "windows",
+  "type": "win32-script",
+  "version": "a-confirmer",
+  "assignment": "available",
+  "install_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Install.ps1",
+  "uninstall_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Uninstall.ps1",
+  "detection": {
+    "type": "file",
+    "path": "%ProgramData%\\ms-playwright"
+  },
+  "legacy_folder": "02-Packages/Playwright",
+  "notes": "Pas d'installeur : le script telecharge Playwright et ses navigateurs. Depend de Node.js, deploye dans Intune mais absent du partage (a ajouter au depot pour declarer la dependance)."
+}
