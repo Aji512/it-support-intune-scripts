@@ -1,0 +1,9 @@
+{
+  "name": "Créer le dossier .NET des outils de dev",
+  "intune_name": "SRC-GBL-SET-Create-NET Folder",
+  "platform": "windows",
+  "detect": "Detection.ps1",
+  "remediate": "Remediation.ps1",
+  "run_as": "system",
+  "legacy_folder": "01-Configurations/09-Scipt-Create-DotNET-folder"
+}
