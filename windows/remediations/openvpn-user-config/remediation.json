@@ -6,5 +6,5 @@
   "remediate": "Remediation.ps1",
   "run_as": "system",
   "legacy_folder": "02-Packages/OpenVPN/Remediation_OpenVPN_All Region_V2",
-  "notes": "Sur le partage : copiee dans les 6 dossiers regionaux OpenVPN, puis regroupee dans Remediation_OpenVPN_All Region."
+  "notes": "Sur le partage : copiee dans les 6 dossiers regionaux OpenVPN, puis regroupee dans Remediation_OpenVPN_All Region (V1 et V2). Seule la V2 est reprise."
 }

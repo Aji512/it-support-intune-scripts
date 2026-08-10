@@ -6,6 +6,8 @@
 #>
 $source = Join-Path $env:ProgramFiles 'OpenVPN\config'
 if (-not (Test-Path $source)) { exit 0 }
+
+# V2 : profils regionaux FR / US / IN, et copie seulement si le fichier differe
 $profiles = Get-ChildItem -Path 'C:\Users' -Directory | Where-Object { $_.Name -notin @('Public', 'Default', 'Default User', 'All Users') }
 foreach ($p in $profiles) {
     $target = Join-Path $p.FullName 'OpenVPN\config'
