@@ -9,4 +9,7 @@ New-Item -ItemType Directory -Path $dst -Force | Out-Null
 foreach ($file in 'FR.ovpn', 'ta.key', 'user.txt') {
     Copy-Item -Path (Join-Path $src $file) -Destination $dst -Force
 }
+
+# V2 : nouveau certificat de l'autorite (renouvele le 24/07/2026)
+Import-Certificate -FilePath (Join-Path $src 'company-ca.cer') -CertStoreLocation 'Cert:\LocalMachine\Root' | Out-Null
 exit 0
