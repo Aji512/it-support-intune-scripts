@@ -2,7 +2,7 @@
   "name": "Configuration OpenVPN",
   "platform": "windows",
   "type": "win32-script",
-  "version": "1.0",
+  "version": "2.0",
   "assignment": "required",
   "uninstall_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Uninstall.ps1",
   "share_files": [
@@ -49,7 +49,8 @@
       "detection": {
         "type": "file",
         "path": "%ProgramFiles%\\OpenVPN\\config\\IN.ovpn"
-      }
+      },
+      "notes": "Pas de V2 pour APAC sur le partage : a valider avant de publier la 2.0."
     }
   ],
   "legacy_folder": "02-Packages/OpenVPN (13-AMER, 14_EMEA, 15_APAC, et leurs _V2)",

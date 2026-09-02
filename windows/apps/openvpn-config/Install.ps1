@@ -29,5 +29,10 @@ foreach ($file in @("$profileName.ovpn", 'ta.key', 'user.txt')) {
     Copy-Item -Path $source -Destination $configDir -Force
 }
 
+# 2.0 : installation du certificat de l'autorite (renouvele)
+$cert = Join-Path $PSScriptRoot 'company-ca.cer'
+if (-not (Test-Path $cert)) { Write-Output 'company-ca.cer absent du colis'; exit 1 }
+Import-Certificate -FilePath $cert -CertStoreLocation 'Cert:\LocalMachine\Root' | Out-Null
+
 Write-Output "Configuration OpenVPN $Region ($profileName) deployee"
 exit 0
