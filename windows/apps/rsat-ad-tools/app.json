@@ -1,0 +1,16 @@
+{
+  "name": "RSAT - outils Active Directory",
+  "intune_name": "WKS-GBL-APP-RSAT AD Tools",
+  "platform": "windows",
+  "type": "win32-script",
+  "version": "1.0",
+  "assignment": "available",
+  "install_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Install-AD-RSAT.ps1",
+  "uninstall_command": "powershell.exe -ExecutionPolicy Bypass -Command \"Remove-WindowsCapability -Online -Name Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0\"",
+  "detection": {
+    "type": "script",
+    "file": "detect.ps1"
+  },
+  "legacy_folder": "02-Packages/RSAT_AD_Only (et RSAT_Test_<trigramme>)",
+  "notes": "Deux dossiers sur le partage (production et test) fusionnes : la version de test, plus recente, est reprise en 1.1. A valider."
+}
