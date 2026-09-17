@@ -3,7 +3,7 @@
   "intune_name": "WKS-GBL-APP-RSAT AD Tools",
   "platform": "windows",
   "type": "win32-script",
-  "version": "1.0",
+  "version": "1.1",
   "assignment": "available",
   "install_command": "powershell.exe -ExecutionPolicy Bypass -File .\\Install-AD-RSAT.ps1",
   "uninstall_command": "powershell.exe -ExecutionPolicy Bypass -Command \"Remove-WindowsCapability -Online -Name Rsat.ActiveDirectory.DS-LDS.Tools~~~~0.0.1.0\"",
