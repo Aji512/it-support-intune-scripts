@@ -1,0 +1,18 @@
+{
+  "name": "NOM DE L'APPLI",
+  "intune_name": "WKS-GBL-APP-NomDeLAppli",
+  "platform": "windows",
+  "type": "win32-script",
+  "version": "1.0.0",
+  "assignment": "required",
+  "installer": {
+    "file": "setup-1.0.0.exe",
+    "source_url": "https://editeur.example/"
+  },
+  "install_command": "powershell.exe -ExecutionPolicy Bypass -File .\\install.ps1",
+  "uninstall_command": "powershell.exe -ExecutionPolicy Bypass -File .\\uninstall.ps1",
+  "detection": {
+    "type": "script",
+    "file": "detect.ps1"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Google Chrome (Mac)",
+  "intune_name": "MAC-GBL-APP-Google Chrome",
+  "platform": "macos",
+  "type": "macos-pkg",
+  "status": "exemple",
+  "version": "143.0.7499.170",
+  "assignment": "available",
+  "installer": {
+    "file": "GoogleChrome.pkg",
+    "source_url": "https://www.google.com/chrome/"
+  },
+  "detection": {
+    "type": "bundle",
+    "bundle_id": "com.google.Chrome",
+    "version": "143.0.7499.170"
+  },
+  "notes": "Exemple : aucune appli Mac sur le partage (seul Defender est deploye sur Mac, depuis Intune). Prefixe MAC- a valider (absent de la convention)."
+}

@@ -1,0 +1,33 @@
+# Installeurs, outils et colis : jamais dans Git (ils restent sur le partage)
+*.exe
+*.msi
+*.msp
+*.mst
+*.msix
+*.appx
+*.intunewin
+*.pkg
+*.dmg
+*.zip
+*.7z
+*.cab
+*.iso
+*.wim
+*.dll
+
+# Secrets, certificats et configurations sensibles (dossier a acces restreint sur le partage)
+*.key
+*.pfx
+*.pem
+*.cer
+*.crt
+*.secret
+*.ovpn
+*.bak
+
+# Divers
+Thumbs.db
+*.log
+_publish/
+catalog.json
+history.json

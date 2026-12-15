@@ -1,0 +1,4 @@
+# Fins de ligne normalisees dans Git, adaptees au poste a l'extraction
+* text=auto
+*.png binary
+*.jpg binary

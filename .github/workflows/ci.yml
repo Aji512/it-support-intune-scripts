@@ -1,0 +1,60 @@
+# Robot du depot : a chaque pull request et a chaque merge sur main.
+# 1. Resume de la PR (versions avant/apres, titre) - ne bloque jamais
+# 2. Controles bloquants (structure, coherence fiche/scripts, fichiers interdits, secrets)
+# 3. PSScriptAnalyzer (erreurs uniquement)
+# 4. Catalogue (catalog.json + history.json) telechargeable depuis le run
+# Il ne modifie rien dans le depot.
+name: Controles
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Bonne pratique en production : epingler les actions sur un SHA de commit
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0   # tout l'historique : dates du catalogue et comparaison avec la branche cible
+
+      - name: Resume de la pull request (versions, titre)
+        if: github.event_name == 'pull_request'
+        continue-on-error: true
+        shell: pwsh
+        env:
+          # Le titre passe par une variable d'environnement, jamais directement dans le script
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          BASE_REF: ${{ github.base_ref }}
+        run: ./tools/Get-PrSummary.ps1
+
+      - name: Structure, fichiers interdits, coherence fiche/scripts, nommage, secrets
+        shell: pwsh
+        run: ./tools/Test-Repository.ps1
+
+      - name: PSScriptAnalyzer (erreurs bloquantes uniquement)
+        shell: pwsh
+        run: |
+          Install-Module PSScriptAnalyzer -Force -Scope CurrentUser
+          $results = Invoke-ScriptAnalyzer -Path . -Recurse -Severity Error
+          $results | Format-Table RuleName, ScriptName, Line, Message -AutoSize
+          if ($results) { throw "$(@($results).Count) erreur(s) PSScriptAnalyzer" }
+
+      - name: Catalogue (catalog.json + tableau dans le resume)
+        shell: pwsh
+        run: ./tools/Build-Catalog.ps1 -Output catalog.json -HistoryOutput history.json
+
+      - name: Publier catalog.json et history.json comme fichiers telechargeables
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalogue
+          path: |
+            catalog.json
+            history.json
+          retention-days: 30

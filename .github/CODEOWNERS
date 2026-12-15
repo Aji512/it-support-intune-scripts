@@ -1,0 +1,15 @@
+# Qui doit relire les changements. La derniere regle qui correspond a un fichier l'emporte :
+# la regle par defaut vient en premier.
+#
+# Demo : tout est attribue a Aji512 (compte perso).
+# Cible dans l'organisation (equipes GitHub, pas des personnes) :
+#   *                          @org/it-support-emea-reviewers   (ceux qui deploient : 3 personnes)
+#   /windows/remediations/     @org/intune-experts              (impact sur tout le parc)
+#   /windows/configurations/   @org/intune-experts
+#   /.github/  /tools/         @org/it-support-emea-admins      (le robot lui-meme)
+
+*                          @Aji512
+/windows/remediations/     @Aji512
+/windows/configurations/   @Aji512
+/.github/                  @Aji512
+/tools/                    @Aji512
