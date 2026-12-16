@@ -13,6 +13,7 @@ param(
 
 $appVendor = 'Postman'
 $appName   = 'Postman'
+$appVersion = '11.40'
 $installer = 'Postman (x64).exe'
 
 . "$PSScriptRoot\AppDeployToolkit\AppDeployToolkitMain.ps1"
